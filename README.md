@@ -5,9 +5,9 @@ ECCO Version 4, release 5 (V4r5) is available [here](https://github.com/MITgcm-c
 
 Scripts in this repository:
 - **v4r5_wmt_func.py**: WMT helper functions
-- **ECCO_WMT_paper_annual.ipynb**: Figs. 1b, 2a-b, 3a-d, S2, S1b-c, S3
+- **ECCO_WMT_paper_annual.ipynb**: Figs. 1b, 2a-b, 3a-d, S1b-c, S2, S3
 - **ECCO_WMT_paper_annual_sigma0.ipynb**: Figs. S3, S4
-- **ECCO_WMT_paper_correlationcalc.ipynb**: load data necessary to make Figs. 4a-d, S6a
+- **ECCO_WMT_paper_correlationcalc.ipynb**: Fig. S5, also loads data necessary to make Figs. 4a-d, S6a
   - This needs to be run 3x: once per $\sigma_2$ range (sea ice formation, melt, whole SIZ) to produce the necessary .npz files (slopes_rs_formation.npz, slopes_rs_melt.npz, slopes_rs_wholeSIZ.npz) to produce Figs. 4a-d, S6a in ECCO_WMT_paper_monthly.ipynb
 - **ECCO_WMT_paper_monthly.ipynb**: Figs. 4a-h, S6a-c
 - **ECCO_IS2_fb.ipynb**: Fig. S1a
